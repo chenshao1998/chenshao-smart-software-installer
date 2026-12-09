@@ -31,7 +31,7 @@
 将本仓库克隆到 Antigravity 全局 Skills 目录：
 
 ```bash
-git clone https://github.com/chenshao1998/chenshao-smart-software-installer.git ~/.gemini/config/skills/smart-software-installer
+git clone https://github.com/chenshao1998/smart-install.git ~/.gemini/config/skills/smart-software-installer
 ```
 
 ### 使用方式
